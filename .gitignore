@@ -1,5 +1,6 @@
 venv/
 assets/venv/
+.venv/
 __pycache__/
 *.pyc
 *.pyo
